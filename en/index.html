@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KJdrones aerial video</title>
+<meta name="claude:search" content="Website of a drone aerial filming company in Valencia: real estate, music videos, sports, events and brands. Shows services with animated scenes, a video portfolio, a launch offer for real estate agencies and contact details. Illustrated landing page with animated drones flying over houses, stages and roads.">
+<meta name="description" content="Drone aerial filming in Valencia: real estate, music videos, sports, events and brands. 4K video, edited and delivered in 48 to 72 hours.">
+<link rel="alternate" hreflang="es" href="https://www.kjdrones.es/">
+<link rel="alternate" hreflang="en" href="https://www.kjdrones.es/en/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#1b7fc4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.kjdrones.es/en/">
+<meta property="og:title" content="KJdrones · Drone aerial filming in Valencia">
+<meta property="og:description" content="Real estate, music videos, sports, events and brands. 4K aerial video, edited and delivered in 48 to 72 hours.">
+<meta property="og:image" content="https://www.kjdrones.es/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08202f);
+--ink:light-dark(#0c2230,#eaf4fa);
+--soft:light-dark(#4a6070,#a9c3d3);
+--sky:light-dark(#1b7fc4,#0d4f7c);
+--skyd:light-dark(#0f5d93,#0a3a5c);
+--pale:light-dark(#eaf5fc,#0d2c40);
+--line:light-dark(#d4e6f2,#1d4660);
+--acc:#f27a1a;--accd:#d4600a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700}
+h3{font-size:19px;font-weight:700;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--acc);color:#1d0e00;border:2px solid var(--acc)}
+.btn:hover{background:var(--accd);border-color:var(--accd);color:#fff}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.ghost:hover{background:rgba(255,255,255,.12);color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--sky);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:21px;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.logo svg{width:40px}.logo span{font-weight:500;opacity:.85}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:10px 12px;text-decoration:none;font-weight:500;border-radius:8px}
+nav ul a:hover{background:rgba(255,255,255,.15)}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:2px solid rgba(255,255,255,.7);border-radius:999px;font-weight:600;text-decoration:none;font-size:14px}.lang:hover{background:#fff;color:#1b7fc4}
+@media(max-width:700px){nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{background:var(--sky);color:#fff;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:#e4f2fb}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 18px}
+.offer{display:inline-flex;align-items:baseline;gap:10px;background:#fff;color:#0c2230;border-radius:14px;padding:10px 16px;margin-bottom:22px;flex-wrap:wrap}
+.offer b{font-family:Sora,sans-serif;font-size:28px;color:var(--accd)}
+.art{align-self:end}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{margin-inline:-16px}}
+.rotor{transform-box:fill-box;transform-origin:center;animation:spin .25s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hover{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* scenes */
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px;margin-top:28px}
+.scene{background:var(--pale);border-radius:20px;overflow:hidden}
+.scene svg{width:100%;height:auto;aspect-ratio:16/10}
+.scene div{padding:16px 20px 20px}
+.scene p{margin:0;color:var(--soft);font-size:15px}
+.beamL,.beamR{transform-box:fill-box;transform-origin:50% 0;animation:sweep 3.2s ease-in-out infinite alternate}
+.beamR{animation-delay:-1.6s}
+@keyframes sweep{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.note1,.note2{animation:float 3s ease-in infinite;opacity:0}
+.note2{animation-delay:1.5s}
+@keyframes float{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-50px);opacity:0}}
+.blink{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+.fw{transform-box:fill-box;transform-origin:center;animation:fw 2.4s ease-out infinite;opacity:0}
+.fw2{animation-delay:.8s}.fw3{animation-delay:1.6s}
+@keyframes fw{0%{transform:scale(.1);opacity:0}15%{opacity:1}100%{transform:scale(1);opacity:0}}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,10%{transform:translateY(70px)}60%,100%{transform:translateY(0)}}
+.crowd circle{animation:jump .6s ease-in-out infinite alternate}
+.crowd circle:nth-child(2n){animation-delay:-.3s}.crowd circle:nth-child(3n){animation-delay:-.15s}
+@keyframes jump{to{transform:translateY(-4px)}}
+.topv{position:relative;border-radius:22px;overflow:hidden;background:#86ab55}
+.topv svg{width:100%;height:auto}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .3s linear infinite}
+.tag2{position:absolute;left:14px;bottom:14px;background:#fff;color:#0c2230;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.stepsw{position:relative;margin-top:30px}
+.stepsw .steps{margin-top:0}
+.fly{position:absolute;top:-58px;left:0;width:70px;animation:fly 9s ease-in-out infinite alternate}
+@keyframes fly{from{left:0}to{left:calc(100% - 70px)}}
+.contact{position:relative;overflow:hidden}
+.contact .wrap{position:relative;z-index:1}
+.cross{position:absolute;top:14%;left:0;width:120px;opacity:.28;animation:cross 22s linear infinite}
+@keyframes cross{from{transform:translateX(-160px)}to{transform:translateX(110vw)}}
+.drone-sm .rotor{animation-duration:.2s}
+
+/* service */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:28px}
+.card{background:var(--pale);border-radius:18px;padding:24px}
+.card svg{width:44px;height:44px;margin-bottom:14px}
+.card p{margin:0;color:var(--soft)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.why{grid-template-columns:minmax(0,1fr)}}
+.stat{display:flex;gap:16px;align-items:baseline;border-top:1px solid var(--line);padding:14px 0}
+.stat b{font-family:Sora,sans-serif;font-size:32px;color:var(--sky);min-width:4.2em}
+:root:not([data-theme=light]) .stat b{color:#6cc0f5}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]) .stat b{color:var(--sky)}}
+:root[data-theme=light] .stat b{color:var(--sky)}
+
+/* portfolio */
+.port{background:var(--pale)}
+.reelwrap{position:relative;margin-top:28px}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
+.clip{flex:none;scroll-snap-align:start;margin:0}
+.clip video{display:block;height:clamp(380px,64vh,560px);aspect-ratio:9/16;width:auto;max-width:calc(100vw - 32px);object-fit:cover;border-radius:18px;background:#0c2230}
+.clip.h video{aspect-ratio:16/9}
+.clip figcaption{padding:10px 4px 0}
+.clip b{display:block;font-family:Sora,sans-serif;font-size:17px}
+.clip span{font-size:14px;color:var(--soft)}
+.rnav{display:flex;gap:10px;margin-top:14px}
+.rnav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--sky);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.rnav button:hover{background:var(--sky);color:#fff}
+
+/* steps */
+.proc{background:#0c2a3d;color:#fff}
+.proc p{color:#c6dcea}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:0;counter-reset:s}
+.step{background:#123a54;border-radius:20px;padding:22px 22px 24px;position:relative;border-top:5px solid var(--acc)}
+.step::before{counter-increment:s;content:counter(s);display:block;font-family:Sora,sans-serif;font-weight:800;font-size:52px;line-height:1;color:var(--acc);margin-bottom:10px}
+.step svg{position:absolute;right:20px;top:24px;width:44px;height:44px}
+.step h3{margin:0 0 6px;font-size:21px;color:#fff}
+.step p{color:#c6dcea;margin:0}
+.proc .cta2{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:30px}
+
+/* price */
+.price{background:var(--skyd);color:#fff}
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
+.ticket{background:#fff;color:#0c2230;border-radius:22px;padding:clamp(22px,3vw,36px)}
+.amt{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.amt b{font-family:Sora,sans-serif;font-size:clamp(56px,8vw,84px);line-height:1;color:var(--accd)}
+.amt span{font-size:18px}
+.ticket ul{list-style:none;padding:0;margin:20px 0 22px}
+.ticket li{padding:9px 0 9px 30px;border-top:1px solid #e1ecf3;position:relative}
+.ticket li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--sky);border-bottom:3px solid var(--sky);transform:rotate(-45deg)}
+.spots{display:flex;gap:6px;margin:8px 0 6px}
+.spots i{flex:1;height:12px;border-radius:6px;background:var(--acc)}.spots i.off{background:#d4e0e8}
+.price p{color:#dcecf7}
+
+/* others */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{background:var(--pale);border-radius:999px;padding:8px 16px;font-weight:500}
+
+/* contact */
+.contact{background:var(--sky);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact p{color:#e4f2fb}
+.ways{display:grid;gap:12px}
+.way{background:rgba(255,255,255,.12);border-radius:14px;padding:14px 18px;text-decoration:none;display:block}
+.way small{display:block;font-size:13px;color:#cfe6f5}
+.way b{font-size:18px;overflow-wrap:anywhere}
+a.way:hover{background:rgba(255,255,255,.2)}
+form{background:#fff;color:#0c2230;border-radius:20px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea,select{font:inherit;font-size:16px;min-height:46px;border:1.5px solid #c5d9e6;border-radius:10px;padding:10px 12px;background:#fff;color:#0c2230;width:100%}
+textarea{min-height:100px;resize:vertical}
+form .btn{border:0;cursor:pointer;font-size:16px}
+.sendrow{display:flex;gap:10px;flex-wrap:wrap}.sendrow .btn{flex:1 1 180px}.btn.ghost2{background:#fff;color:#0c2230;border-color:#0c2230}.btn.ghost2:hover{background:#0c2230;color:#fff}
+#out{display:none;background:#eaf5fc;border-radius:12px;padding:14px;font-size:15px}
+#out textarea{margin:8px 0;min-height:140px}
+footer{background:#071a26;color:#a9c3d3;padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="dr" viewBox="-75 -26 150 56">
+    <rect x="-66" y="-6" width="132" height="8" rx="4" fill="#26323b"/>
+    <rect x="-30" y="-16" width="60" height="28" rx="12" fill="#eef3f6"/>
+    <rect x="-30" y="-2" width="60" height="14" rx="7" fill="#c9d4db"/>
+    <rect x="-12" y="12" width="24" height="14" rx="5" fill="#26323b"/>
+    <circle cx="0" cy="20" r="5" fill="#1b7fc4"/>
+    <rect x="-70" y="-16" width="8" height="14" rx="3" fill="#26323b"/><rect x="62" y="-16" width="8" height="14" rx="3" fill="#26323b"/>
+    <ellipse class="rotor" cx="-66" cy="-18" rx="34" ry="5" fill="#fff" fill-opacity=".8"/>
+    <ellipse class="rotor" cx="66" cy="-18" rx="34" ry="5" fill="#fff" fill-opacity=".8"/>
+    <circle class="blink" cx="22" cy="-4" r="3" fill="#f2361a"/>
+  </symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#f27a1a"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M13 13l22 22M35 13L13 35"/></g><g fill="none" stroke="#fff" stroke-width="2.6"><circle cx="11" cy="11" r="6"/><circle cx="37" cy="11" r="6"/><circle cx="11" cy="37" r="6"/><circle cx="37" cy="37" r="6"/></g><rect x="16" y="16" width="16" height="16" rx="5" fill="#fff"/><text x="24" y="28.2" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="10.5" fill="#d4600a">KJ</text></svg>
+      KJ<span>drones</span>
+    </a>
+    <ul>
+      <li><a href="#servicios">Services</a></li>
+      <li><a href="#proceso">How we work</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#precio">Pricing</a></li>
+      <li><a href="#contacto">Contact</a></li>
+    </ul>
+    <a class="lang" href="../" hreflang="es" lang="es">ES</a>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Drone aerial filming in Valencia</h1>
+      <p>Cinematic 4K shots for real estate, music videos, athletes, events and brands. We plan the flight, film it and deliver your video edited and ready to publish.</p>
+      <div class="cta">
+        <a class="btn" href="#contacto">Get a quote</a>
+        <a class="btn ghost" href="#portfolio">Watch videos</a>
+      </div>
+      <div class="offer"><b>€100</b> per property for real estate agencies · launch offer</div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 640 460" role="img" aria-label="Drone filming a house with a pool and palm trees by the sea in Valencia">
+        <defs>
+          <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2a93d6"/><stop offset="1" stop-color="#5fb7e8"/></linearGradient>
+          <linearGradient id="land" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d6a8"/><stop offset="1" stop-color="#d9be86"/></linearGradient>
+          <linearGradient id="pool" x1="0" x2="1"><stop offset="0" stop-color="#3fd0e8"/><stop offset="1" stop-color="#18a3cf"/></linearGradient>
+          <linearGradient id="beam" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+        </defs>
+        <!-- far city skyline -->
+        <g fill="#5aa6d6">
+          <rect x="20" y="150" width="26" height="40"/><rect x="50" y="134" width="20" height="56"/><rect x="74" y="160" width="34" height="30"/>
+          <path d="M120 190v-34a24 14 0 0 1 48 0v34z"/><rect x="176" y="144" width="18" height="46"/><rect x="520" y="152" width="22" height="38"/><rect x="548" y="140" width="16" height="50"/><rect x="570" y="162" width="40" height="28"/>
+        </g>
+        <!-- sea -->
+        <path d="M0 186h640v70H0z" fill="url(#sea)"/>
+        <path d="M30 210h60M160 226h80M380 206h70M500 232h90" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+        <!-- beach & land -->
+        <path d="M0 250c120-16 250 8 360-4s200-14 280 0v214H0z" fill="url(#land)"/>
+        <path d="M0 300c140-20 300 10 640-14v174H0z" fill="#9fbf6a"/>
+        <path d="M0 340c200-18 380 14 640-10v130H0z" fill="#86ab55"/>
+        <!-- plot boundary -->
+        <path d="M150 312l290-24 140 86-330 40z" fill="#b6d27c" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/>
+        <!-- pool -->
+        <path d="M352 336l100-8 40 26-104 9z" fill="#e9f3f7"/>
+        <path d="M362 338l84-7 32 21-88 8z" fill="url(#pool)"/>
+        <path d="M380 342l40-3" stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- house shadow -->
+        <path d="M200 372l130-12 40 22-132 14z" fill="#5f8a3a" opacity=".55"/>
+        <!-- house body -->
+        <path d="M196 312l120-10v58l-120 12z" fill="#f7f1e6"/>
+        <path d="M316 302l46 26v56l-46-24z" fill="#dccfb8"/>
+        <!-- roof -->
+        <path d="M188 314l126-12 54 30-130 12z" fill="#d9653b"/>
+        <path d="M188 314l46 30 4 0-50-30z" fill="#b84d27"/>
+        <path d="M238 344l130-12v6l-130 12z" fill="#a8441f"/>
+        <path d="M214 318l100-9M226 326l110-10M240 335l112-10" stroke="#c2532c" stroke-width="2"/>
+        <!-- windows & door -->
+        <g fill="#2f6b8f"><path d="M210 336l20-2v16l-20 2z"/><path d="M246 332l20-2v16l-20 2z"/><path d="M282 329l18-2v26l-18 2z"/><path d="M330 340l18 10v16l-18-10z"/></g>
+        <!-- terrace -->
+        <path d="M318 362l50 28 30-3-46-28z" fill="#e2d2b4"/>
+        <!-- palms -->
+        <g>
+          <path d="M150 380q6-40 2-72" stroke="#7a5a35" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g fill="#3f8a3a"><path d="M152 308q-30-6-44 10q24-8 44-10z"/><path d="M152 308q28-10 44 4q-22-4-44-4z"/><path d="M152 308q-12-24-32-28q18 14 32 28z"/><path d="M152 308q14-22 34-22q-20 10-34 22z"/></g>
+          <ellipse cx="150" cy="382" rx="18" ry="5" fill="#5f8a3a" opacity=".6"/>
+          <path d="M520 360q4-34 0-60" stroke="#7a5a35" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g fill="#3f8a3a"><path d="M520 300q-28-4-40 10q22-6 40-10z"/><path d="M520 300q26-8 40 6q-20-4-40-6z"/><path d="M520 300q-10-22-30-26q16 12 30 26z"/><path d="M520 300q12-20 32-20q-18 10-32 20z"/></g>
+          <ellipse cx="520" cy="362" rx="16" ry="4" fill="#5f8a3a" opacity=".6"/>
+        </g>
+        <!-- camera frame on house -->
+        <path d="M170 292v-14h22M450 278h22v14M170 400v14h22M472 400v14h-22" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="185" cy="268" r="5" fill="#f2361a"/><text x="196" y="273" fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600">REC 4K</text>
+        <!-- beam -->
+        <path d="M440 120L240 300h220z" fill="url(#beam)"/>
+        <!-- drone -->
+        <g class="hover">
+          <ellipse cx="440" cy="250" rx="0" ry="0"/>
+          <g transform="translate(440 104)">
+            <rect x="-66" y="-6" width="132" height="8" rx="4" fill="#26323b"/>
+            <rect x="-30" y="-16" width="60" height="28" rx="12" fill="#eef3f6"/>
+            <rect x="-30" y="-2" width="60" height="14" rx="7" fill="#c9d4db"/>
+            <rect x="-12" y="12" width="24" height="14" rx="5" fill="#26323b"/>
+            <circle cx="0" cy="20" r="5" fill="#1b7fc4"/><circle cx="-2" cy="18" r="1.6" fill="#fff"/>
+            <rect x="-70" y="-16" width="8" height="14" rx="3" fill="#26323b"/><rect x="62" y="-16" width="8" height="14" rx="3" fill="#26323b"/>
+            <ellipse class="rotor" cx="-66" cy="-18" rx="34" ry="5" fill="#fff" fill-opacity=".75"/>
+            <ellipse class="rotor" cx="66" cy="-18" rx="34" ry="5" fill="#fff" fill-opacity=".75"/>
+            <circle cx="22" cy="-4" r="3" fill="#f27a1a"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="servicios">
+  <div class="wrap">
+    <h2>What we film</h2>
+    <p>Every project needs a different flight. We adapt camera moves, altitude and editing to the story you want to tell.</p>
+    <div class="scenes">
+      <article class="scene">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Drone orbiting a house with a pool">
+          <defs><linearGradient id="sk1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7cc3ee"/><stop offset="1" stop-color="#cfeaf9"/></linearGradient></defs>
+          <path d="M0 0h320v120H0z" fill="url(#sk1)"/>
+          <path d="M0 112c80-10 200 6 320-4v92H0z" fill="#9fbf6a"/>
+          <path d="M0 150c90-10 220 8 320-6v56H0z" fill="#86ab55"/>
+          <ellipse cx="160" cy="132" rx="120" ry="34" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/>
+          <path d="M186 138l52-4 18 12-54 5z" fill="#3fd0e8" stroke="#e9f3f7" stroke-width="3"/>
+          <path d="M106 112l70-6v40l-70 7z" fill="#f7f1e6"/><path d="M176 106l28 16v38l-28-14z" fill="#dccfb8"/>
+          <path d="M100 113l75-7 33 18-77 8z" fill="#d9653b"/><path d="M131 132l77-8v4l-77 8z" fill="#a8441f"/>
+          <g fill="#2f6b8f"><path d="M116 128l14-1v12l-14 1z"/><path d="M144 125l14-1v12l-14 1z"/></g>
+          <path d="M70 158q4-26 1-44" stroke="#7a5a35" stroke-width="4" fill="none"/><g fill="#3f8a3a"><path d="M71 114q-20-4-30 8q16-6 30-8z"/><path d="M71 114q20-8 30 3q-15-3-30-3z"/><path d="M71 114q-8-16-22-18q12 9 22 18z"/></g>
+          <g><use href="#dr" x="-22" y="-9" width="44" height="16.4"/><animateMotion dur="9s" repeatCount="indefinite" path="M280 132a120 34 0 1 1-240 0a120 34 0 1 1 240 0"/></g>
+        </svg>
+        <div><h3>Real estate</h3><p>Orbits around the home, plot, pool and surroundings so your listing stands out on property portals.</p></div>
+      </article>
+      <article class="scene">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Drone filming a singer on a stage with spotlights">
+          <path d="M0 0h320v200H0z" fill="#0b1830"/>
+          <g fill="#fff" opacity=".7"><circle cx="30" cy="24" r="1.2"/><circle cx="90" cy="14" r="1"/><circle cx="250" cy="20" r="1.3"/><circle cx="296" cy="44" r="1"/><circle cx="200" cy="10" r="1"/></g>
+          <path class="beamL" d="M90 0l-46 170h92z" fill="#f27a1a" opacity=".28"/>
+          <path class="beamR" d="M230 0l-46 170h92z" fill="#6cc0f5" opacity=".28"/>
+          <path d="M20 168h280v32H20z" fill="#1d2f4a"/><path d="M20 168h280v5H20z" fill="#f27a1a"/>
+          <circle cx="160" cy="112" r="9" fill="#0c1424"/>
+          <path d="M150 168l2-36q8-8 16 0l2 36z" fill="#0c1424"/>
+          <path d="M152 136l-10 14M168 136l8-16" stroke="#0c1424" stroke-width="5" stroke-linecap="round"/>
+          <path d="M178 120v48M172 168h12" stroke="#5a6b80" stroke-width="2.5"/><circle cx="177" cy="118" r="3" fill="#5a6b80"/>
+          <text class="note1" x="196" y="110" fill="#f27a1a" font-size="20" font-family="sans-serif">♪</text>
+          <text class="note2" x="122" y="104" fill="#6cc0f5" font-size="18" font-family="sans-serif">♫</text>
+          <g class="hover"><use href="#dr" x="212" y="40" width="70" height="26.1"/></g>
+          <path d="M247 70l-60 40" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 4" opacity=".6"/>
+        </svg>
+        <div><h3>Music videos</h3><p>Opening shots, tracking moves and shots impossible from the ground for your song or band.</p></div>
+      </article>
+      <article class="scene">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Drone following a cyclist on a mountain road">
+          <defs><linearGradient id="sk3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9fd4f3"/><stop offset="1" stop-color="#e2f2fb"/></linearGradient></defs>
+          <path d="M0 0h320v200H0z" fill="url(#sk3)"/>
+          <path d="M0 96l50-40 40 26 50-46 60 44 40-22 80 46v136H0z" fill="#a8c4d8"/>
+          <path d="M0 120c60-20 120 4 180-10s100-6 140 6v84H0z" fill="#9fbf6a"/>
+          <path d="M0 160c80-14 180 10 320-8v48H0z" fill="#86ab55"/>
+          <path id="road" d="M-20 182C60 176 80 138 150 140S250 118 340 126" fill="none" stroke="#5c6670" stroke-width="16" stroke-linecap="round"/>
+          <path d="M-20 182C60 176 80 138 150 140S250 118 340 126" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 8"/>
+          <g><g transform="translate(-10 -14)"><circle cx="0" cy="10" r="6" fill="none" stroke="#0c2230" stroke-width="2"/><circle cx="20" cy="10" r="6" fill="none" stroke="#0c2230" stroke-width="2"/><path d="M0 10l7-10h9l4 10M7 0l3-6h5" stroke="#0c2230" stroke-width="2" fill="none"/><circle cx="13" cy="-12" r="3.5" fill="#f27a1a"/><path d="M13 -9l-3 9" stroke="#f27a1a" stroke-width="4" stroke-linecap="round"/></g>
+            <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M-20 182C60 176 80 138 150 140S250 118 340 126"/></g>
+          <g><use href="#dr" x="-60" y="-80" width="52" height="19.4"/><animateMotion dur="7s" repeatCount="indefinite" path="M-20 182C60 176 80 138 150 140S250 118 340 126"/></g>
+        </svg>
+        <div><h3>Sports</h3><p>Follow shots of cyclists, runners, surfers or drivers with full-speed action footage.</p></div>
+      </article>
+      <article class="scene">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Drone rising over a night event with fireworks">
+          <defs><linearGradient id="sk4" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1b3a6b"/><stop offset="1" stop-color="#f29a5a"/></linearGradient></defs>
+          <path d="M0 0h320v200H0z" fill="url(#sk4)"/>
+          <g fill="none" stroke-width="2.5" stroke-linecap="round">
+            <g class="fw" stroke="#ffd36b"><path d="M70 50l0-22M70 50l16-16M70 50l22 0M70 50l16 16M70 50l-16 16M70 50l-22 0M70 50l-16-16"/></g>
+            <g class="fw fw2" stroke="#ff7ab0"><path d="M250 40l0-20M250 40l14-14M250 40l20 0M250 40l14 14M250 40l-14 14M250 40l-20 0M250 40l-14-14"/></g>
+            <g class="fw fw3" stroke="#8fe3ff"><path d="M170 30l0-16M170 30l11-11M170 30l16 0M170 30l11 11M170 30l-11 11M170 30l-16 0M170 30l-11-11"/></g>
+          </g>
+          <path d="M40 150v-40h60v-20h40v20h80v-30h30v30h40v40z" fill="#14233d"/>
+          <g fill="#f2c86b"><rect x="54" y="120" width="10" height="8"/><rect x="74" y="120" width="10" height="8"/><rect x="152" y="120" width="10" height="8"/><rect x="172" y="120" width="10" height="8"/><rect x="192" y="120" width="10" height="8"/><rect x="232" y="100" width="8" height="8"/><rect x="260" y="124" width="10" height="8"/></g>
+          <path d="M0 150h320v50H0z" fill="#0c1a2e"/>
+          <g class="crowd" fill="#2b4466"><circle cx="14" cy="166" r="5"/><circle cx="32" cy="166" r="5"/><circle cx="50" cy="166" r="5"/><circle cx="68" cy="166" r="5"/><circle cx="86" cy="166" r="5"/><circle cx="104" cy="166" r="5"/><circle cx="122" cy="166" r="5"/><circle cx="140" cy="166" r="5"/><circle cx="158" cy="166" r="5"/><circle cx="176" cy="166" r="5"/><circle cx="194" cy="166" r="5"/><circle cx="212" cy="166" r="5"/><circle cx="230" cy="166" r="5"/><circle cx="248" cy="166" r="5"/><circle cx="266" cy="166" r="5"/><circle cx="284" cy="166" r="5"/><circle cx="302" cy="166" r="5"/></g>
+          <g class="rise"><use href="#dr" x="122" y="90" width="76" height="28.4"/></g>
+        </svg>
+        <div><h3>Events and brands</h3><p>Weddings, festivals, hotels, restaurants, construction sites and companies: a reveal shot that impresses from the first second.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band proc" id="proceso">
+  <div class="wrap">
+    <h2>How we work</h2>
+    <p style="margin-bottom:76px">From the first call to the finished video in four steps. No hassle for you: we handle permits, flying and editing.</p>
+    <div class="stepsw"><svg class="fly drone-sm" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr" x="-75" y="-26" width="150" height="56"/></svg><div class="steps" id="steps"></div></div>
+    <div class="cta2"><a class="btn" href="#contacto">Start my project</a><span>Reply and proposal as soon as possible by WhatsApp or email.</span></div>
+  </div>
+</section>
+
+<section class="band" id="incluye">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p>You tell us about the project, we fly, film and deliver it edited.</p>
+    <div class="grid3" id="incl"></div>
+    <p class="note" style="margin-top:16px">Length, number of photos and turnaround depend on each project.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap why">
+    <div>
+      <h2>What you can only see from the air</h2>
+      <p>From the ground you can't feel the size of a plot, the energy of a concert or the speed of a descent. From the air, in ten seconds, you can.</p>
+      <p>A good aerial shot adds scale, context and emotion. It's what keeps people watching your video.</p>
+      <div id="facts"></div>
+    </div>
+    <div class="topv">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Top-down view of a drone flying over rooftops, a pool and trees">
+        <path d="M0 0h520v380H0z" fill="#86ab55"/>
+        <path d="M0 250h520v40H0z" fill="#8a949c"/><path d="M0 270h520" stroke="#fff" stroke-width="2" stroke-dasharray="14 12"/>
+        <path d="M300 0h36v380h-36z" fill="#8a949c"/>
+        <g><rect x="40" y="40" width="150" height="100" fill="#d9653b"/><path d="M40 90h150" stroke="#a8441f" stroke-width="4"/><path d="M40 40l40 50-40 50M190 40l-40 50 40 50" stroke="#b84d27" stroke-width="2" fill="none"/></g>
+        <rect x="70" y="160" width="90" height="50" rx="6" fill="#e9f3f7"/><rect x="78" y="167" width="74" height="36" rx="4" fill="#25b8dc"/>
+        <rect x="370" y="40" width="110" height="80" fill="#c9d4db"/><rect x="380" y="50" width="90" height="60" fill="#b8c4cc"/>
+        <rect x="370" y="140" width="110" height="80" fill="#d9653b"/><path d="M425 140v80" stroke="#a8441f" stroke-width="4"/>
+        <rect x="40" y="300" width="230" height="60" fill="#e2d2b4"/><path d="M40 330h230" stroke="#cbb994" stroke-width="3"/>
+        <rect x="370" y="300" width="110" height="60" fill="#d9653b"/>
+        <g fill="#3f7a35"><circle cx="230" cy="60" r="18"/><circle cx="250" cy="110" r="14"/><circle cx="220" cy="190" r="16"/><circle cx="30" cy="200" r="12"/><circle cx="500" cy="240" r="12"/><circle cx="350" cy="320" r="14"/><circle cx="280" cy="330" r="12"/></g>
+        <g>
+          <g transform="translate(-60 -60)">
+            <ellipse cx="66" cy="74" rx="44" ry="44" fill="#000" opacity=".15"/>
+            <path d="M28 28l64 64M92 28l-64 64" stroke="#26323b" stroke-width="9" stroke-linecap="round"/>
+            <rect x="44" y="40" width="32" height="40" rx="12" fill="#eef3f6"/><rect x="52" y="76" width="16" height="10" rx="4" fill="#26323b"/>
+            <circle class="blink" cx="60" cy="48" r="3" fill="#f2361a"/>
+            <g fill="#fff" fill-opacity=".55" stroke="#26323b" stroke-opacity=".3"><g class="spin"><circle cx="28" cy="28" r="20"/><path d="M9 28h38" stroke="#fff" stroke-opacity=".9" stroke-width="3"/></g><g class="spin"><circle cx="92" cy="28" r="20"/><path d="M73 28h38" stroke="#fff" stroke-opacity=".9" stroke-width="3"/></g><g class="spin"><circle cx="28" cy="92" r="20"/><path d="M9 92h38" stroke="#fff" stroke-opacity=".9" stroke-width="3"/></g><g class="spin"><circle cx="92" cy="92" r="20"/><path d="M73 92h38" stroke="#fff" stroke-opacity=".9" stroke-width="3"/></g></g>
+          </g>
+          <animateMotion dur="16s" repeatCount="indefinite" path="M260 150c80-60 160 0 120 60s-160 70-220 20S180 210 260 150z"/>
+        </g>
+        <path d="M24 24v-14h24M496 24v-14h-24M24 356v14h24M496 356v14h-24" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="tag2">Top-down shot</span>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="band port" id="portfolio">
+  <div class="wrap">
+    <h2>Portfolio</h2>
+    <p>Our showreel and aerial shots we filmed in Valencia. Press play to watch them.</p>
+    <div class="reelwrap"><div class="reel" id="reel" tabindex="0" aria-label="Portfolio videos"></div><div class="rnav"><button type="button" id="prev" aria-label="Previous video">&#8249;</button><button type="button" id="next" aria-label="Next video">&#8250;</button></div></div>
+  </div>
+</section>
+
+<section class="band price" id="precio">
+  <div class="wrap">
+    <div>
+      <h2>Launch offer for real estate agencies</h2>
+      <p>We are growing our portfolio in Valencia city and want to work with local real estate agencies. That's why we are opening only 5 spots at a fixed price of €100 per property.</p>
+      <p>No contract and no minimum volume: book one shoot, see the result and decide.</p>
+      <p>Music video, sports, event or brand? We'll prepare a custom quote.</p>
+    </div>
+    <div class="ticket">
+      <div class="amt"><b>€100</b><span>per property, VAT not included</span></div>
+      <ul id="pricelist"></ul>
+      <div class="spots" id="spots" aria-hidden="true"></div>
+      <p class="note" style="color:#4a6070;font-size:15px;font-weight:600" id="left">3 of 5 spots left</p>
+      <a class="btn" href="#contacto" style="margin-top:8px">I want a spot</a>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <svg class="cross" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr" x="-75" y="-26" width="150" height="56"/></svg>
+  <div class="wrap">
+    <div>
+      <h2>Tell us about your project</h2>
+      <p>Tell us what you want to film and where, and we'll reply with a proposal and a date as soon as possible.</p>
+      <div class="ways">
+        <a class="way" id="wa" href="#contacto"><small>WhatsApp or phone</small><b id="phoneTx">Phone</b></a>
+        <a class="way" id="em" href="#contacto"><small>Email</small><b id="mailTx">Email</b></a>
+        <a class="way" id="ig" href="#contacto"><small>Instagram</small><b id="igTx">Instagram</b></a>
+      </div>
+    </div>
+    <form id="f">
+      <label for="nom">Name or company<input id="nom" name="nom" autocomplete="organization" required></label>
+      <label for="dir">Filming location<input id="dir" name="dir" required></label>
+      <label for="tipo">Type of project<select id="tipo" name="tipo"><option>Property</option><option>Music video</option><option>Sports</option><option>Event or wedding</option><option>Company or brand</option><option>Other</option></select></label>
+      <label for="msg">Comments<textarea id="msg" name="msg" placeholder="Preferred date, video idea, length..."></textarea></label>
+      <div class="sendrow"><button class="btn" type="submit" name="via" value="wa">Send via WhatsApp</button><button class="btn ghost2" type="submit" name="via" value="mail">Send via email</button></div>
+      <div id="out" role="status">If WhatsApp or your email app didn't open, copy the message and send it to +34 665 891 246 or kjdroneskj@gmail.com:<textarea id="outTx" readonly></textarea><button class="btn" type="button" id="copy">Copy message</button></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>KJdrones · Drone aerial videography in Valencia</span>
+    <span>Valencia city and surroundings · AESA operator registration in progress</span>
+  </div>
+</footer>
+
+<script>
+{
+const C={phone:"+34 665 891 246",whatsapp:"34665891246",email:"kjdroneskj@gmail.com",instagram:"kjdrones.es"};
+
+const icon=d=>`<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#f27a1a" opacity=".16"/><path d="${d}" fill="none" stroke="#f27a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const incl=[
+ ["M12 15h14v14H12zM26 19l7-4v14l-7-4","4K edited video","Edited with rhythm, color graded, in horizontal and vertical formats for web and social media."],
+ ["M12 16h20v14H12zM17 16l2-3h6l2 3M22 23m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0","Aerial photos","High-resolution photos of the location, surroundings or action, ready to use."],
+ ["M22 12v10l6 4M22 32a10 10 0 1 0 0-20a10 10 0 0 0 0 20","Delivery in 48 to 72 hours","We send you a download link with all the final material."]
+];
+document.getElementById("incl").innerHTML=incl.map(([d,h,p])=>`<div class="card">${icon(d)}<h3>${h}</h3><p>${p}</p></div>`).join("");
+
+const facts=[["4K","filming quality"],["1 flight","video and photos in the same session"],["Valencia","city and surroundings"]];
+document.getElementById("facts").innerHTML=facts.map(([b,t])=>`<div class="stat"><b>${b}</b><span>${t}</span></div>`).join("");
+
+/* Portfolio: vídeos en la carpeta v/ (src, poster). h:1 = horizontal */
+const clips=[
+ {f:"promo",t:"Showreel",z:"KJdrones in 30 seconds"},
+ {f:"t1",t:"City of Arts and Sciences",z:"Aerial shot · Valencia"},
+ {f:"t2",t:"Turia Gardens bridge",z:"Aerial shot · Valencia"},
+ {f:"t3",t:"Avenues and skyline",z:"Aerial shot · Valencia"},
+ {f:"t4",t:"Valencia at dusk",z:"Aerial shot · Valencia"},
+ {f:"t5",t:"Night quickshot",z:"Automated tracking shot",h:1}
+];
+const reel=document.getElementById("reel");
+reel.innerHTML=clips.map(c=>`<figure class="clip${c.h?" h":""}"><video src="../v/${c.f}.mp4" poster="../v/${c.f}.jpg" preload="none" controls muted playsinline loop></video><figcaption><b>${c.t}</b><span>${c.z}</span></figcaption></figure>`).join("");
+reel.querySelectorAll("video").forEach(v=>v.addEventListener("play",()=>reel.querySelectorAll("video").forEach(o=>o!==v&&o.pause())));
+const go=d=>{const it=[...reel.children],x=reel.scrollLeft,cur=it.findIndex(e=>e.offsetLeft-reel.offsetLeft>=x-4),n=Math.max(0,Math.min(it.length-1,(cur<0?0:cur)+d));reel.scrollTo({left:it[n].offsetLeft-reel.offsetLeft,behavior:"smooth"})};
+document.getElementById("prev").addEventListener("click",()=>go(-1));
+document.getElementById("next").addEventListener("click",()=>go(1));
+reel.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
+
+const steps=[
+ ["You share the idea","What you want to film, where, and what it's for."],
+ ["We plan the flight","We check the airspace, permits and the best light."],
+ ["We film","A flight session with camera moves designed for your video."],
+ ["You get the video","Edited and ready to publish in 48 to 72 hours."]
+];
+const sic=["M12 14h20v13H20l-6 5v-5h-2z","M12 30l20-16M22 12l10 2-2 10M12 30l4-1","M12 16h14v12H12zM26 19l6-4v14l-6-4","M22 12v14M16 20l6 6 6-6M12 32h20"];
+document.getElementById("steps").innerHTML=steps.map(([h,p],i)=>`<div class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#f27a1a" opacity=".18"/><path d="${sic[i]}" fill="none" stroke="#f27a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${h}</h3><p>${p}</p></div>`).join("");
+
+/* Plazas de la oferta: baja "quedan" cada vez que se cierre una inmobiliaria */
+const PLAZAS={total:5,quedan:3};
+document.getElementById("spots").innerHTML=Array.from({length:PLAZAS.total},(_,i)=>`<i${i<PLAZAS.quedan?"":' class="off"'}></i>`).join("");
+document.getElementById("left").textContent=PLAZAS.quedan>0?`${PLAZAS.quedan} of ${PLAZAS.total} spots left`:"Launch spots sold out";
+const pl=["60 to 90 second edited aerial video","10 to 15 aerial photos","Horizontal and vertical versions","Travel included within Valencia city"];
+document.getElementById("pricelist").innerHTML=pl.map(x=>`<li>${x}</li>`).join("");
+
+
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("svg").forEach(v=>v.pauseAnimations&&v.pauseAnimations());
+const set=(id,txId,val,href)=>{if(val){document.getElementById(txId).textContent=val;const a=document.getElementById(id);a.href=href;a.target="_blank";a.rel="noopener"}};
+set("wa","phoneTx",C.phone,C.whatsapp?"https://wa.me/"+C.whatsapp:"tel:"+C.phone);
+set("em","mailTx",C.email,"mailto:"+C.email);
+set("ig","igTx",C.instagram&&"@"+C.instagram,"https://instagram.com/"+C.instagram);
+
+const f=document.getElementById("f"),out=document.getElementById("out"),tx=document.getElementById("outTx");
+f.addEventListener("submit",e=>{e.preventDefault();
+ const g=id=>document.getElementById(id).value.trim();
+ tx.value=`Hi KJdrones, I'm ${g("nom")}. I'd like an aerial video (${g("tipo").toLowerCase()}) in ${g("dir")}.${g("msg")?"\n"+g("msg"):""}`;
+ out.style.display="block";
+ const via=e.submitter?.value||"wa",t=encodeURIComponent(tx.value);
+ const url=via==="mail"?`mailto:${C.email}?subject=${encodeURIComponent("Aerial filming - "+g("tipo"))}&body=${t}`:`https://wa.me/${C.whatsapp}?text=${t}`;
+ const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+});
+document.getElementById("copy").addEventListener("click",async e=>{
+ try{await navigator.clipboard.writeText(tx.value);e.target.textContent="Copied"}catch{tx.select();e.target.textContent="Select and copy"}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
