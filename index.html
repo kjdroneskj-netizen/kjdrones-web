@@ -166,6 +166,7 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 input,textarea,select{font:inherit;font-size:16px;min-height:46px;border:1.5px solid #c5d9e6;border-radius:10px;padding:10px 12px;background:#fff;color:#0c2230;width:100%}
 textarea{min-height:100px;resize:vertical}
 form .btn{border:0;cursor:pointer;font-size:16px}
+.sendrow{display:flex;gap:10px;flex-wrap:wrap}.sendrow .btn{flex:1 1 180px}.btn.ghost2{background:#fff;color:#0c2230;border-color:#0c2230}.btn.ghost2:hover{background:#0c2230;color:#fff}
 #out{display:none;background:#eaf5fc;border-radius:12px;padding:14px;font-size:15px}
 #out textarea{margin:8px 0;min-height:140px}
 footer{background:#071a26;color:#a9c3d3;padding:28px max(5vw,16px);font-size:14px}
@@ -460,8 +461,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <label for="dir">Lugar de la grabación<input id="dir" name="dir" required></label>
       <label for="tipo">Tipo de proyecto<select id="tipo" name="tipo"><option>Inmueble</option><option>Videoclip</option><option>Deporte</option><option>Evento o boda</option><option>Empresa o marca</option><option>Otro</option></select></label>
       <label for="msg">Comentarios<textarea id="msg" name="msg" placeholder="Fecha preferida, idea del vídeo, duración..."></textarea></label>
-      <button class="btn" type="submit">Preparar mensaje</button>
-      <div id="out" role="status">Copia este mensaje y envíanoslo por WhatsApp o email:<textarea id="outTx" readonly></textarea><button class="btn" type="button" id="copy">Copiar mensaje</button></div>
+      <div class="sendrow"><button class="btn" type="submit" name="via" value="wa">Enviar por WhatsApp</button><button class="btn ghost2" type="submit" name="via" value="mail">Enviar por email</button></div>
+      <div id="out" role="status">Si no se ha abierto WhatsApp o tu correo, copia el mensaje y envíalo al +34 665 891 246 o a kjdroneskj@gmail.com:<textarea id="outTx" readonly></textarea><button class="btn" type="button" id="copy">Copiar mensaje</button></div>
     </form>
   </div>
 </section>
@@ -532,6 +533,9 @@ f.addEventListener("submit",e=>{e.preventDefault();
  const g=id=>document.getElementById(id).value.trim();
  tx.value=`Hola KJdrones, soy ${g("nom")}. Quiero un vídeo aéreo (${g("tipo").toLowerCase()}) en ${g("dir")}.${g("msg")?"\n"+g("msg"):""}`;
  out.style.display="block";
+ const via=e.submitter?.value||"wa",t=encodeURIComponent(tx.value);
+ const url=via==="mail"?`mailto:${C.email}?subject=${encodeURIComponent("Grabación aérea - "+g("tipo"))}&body=${t}`:`https://wa.me/${C.whatsapp}?text=${t}`;
+ const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
 });
 document.getElementById("copy").addEventListener("click",async e=>{
  try{await navigator.clipboard.writeText(tx.value);e.target.textContent="Copiado"}catch{tx.select();e.target.textContent="Selecciona y copia"}
