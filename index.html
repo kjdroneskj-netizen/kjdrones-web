@@ -138,11 +138,15 @@ nav ul a:hover{background:rgba(255,255,255,.15)}
 .rnav button:hover{background:var(--sky);color:#fff}
 
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;margin-top:30px;counter-reset:s}
-.step{padding:20px 20px 20px 0;border-top:4px solid var(--sky);position:relative}
-.step::before{counter-increment:s;content:counter(s);position:absolute;top:-20px;left:0;width:36px;height:36px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Sora,sans-serif}
-.step h3{margin-top:24px}
-.step p{color:var(--soft);margin:0}
+.proc{background:#0c2a3d;color:#fff}
+.proc p{color:#c6dcea}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:0;counter-reset:s}
+.step{background:#123a54;border-radius:20px;padding:22px 22px 24px;position:relative;border-top:5px solid var(--acc)}
+.step::before{counter-increment:s;content:counter(s);display:block;font-family:Sora,sans-serif;font-weight:800;font-size:52px;line-height:1;color:var(--acc);margin-bottom:10px}
+.step svg{position:absolute;right:20px;top:24px;width:44px;height:44px}
+.step h3{margin:0 0 6px;font-size:21px;color:#fff}
+.step p{color:#c6dcea;margin:0}
+.proc .cta2{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:30px}
 
 /* price */
 .price{background:var(--skyd);color:#fff}
@@ -208,6 +212,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     </a>
     <ul>
       <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proceso">Cómo trabajamos</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#precio">Precio</a></li>
       <li><a href="#contacto">Contacto</a></li>
@@ -375,7 +380,16 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 </section>
 
-<section class="band" style="padding-top:0" id="incluye">
+<section class="band proc" id="proceso">
+  <div class="wrap">
+    <h2>Cómo trabajamos</h2>
+    <p style="margin-bottom:76px">De la primera llamada al vídeo terminado en cuatro pasos. Sin complicaciones para ti: nosotros nos encargamos de permisos, vuelo y edición.</p>
+    <div class="stepsw"><svg class="fly drone-sm" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr" x="-75" y="-26" width="150" height="56"/></svg><div class="steps" id="steps"></div></div>
+    <div class="cta2"><a class="btn" href="#contacto">Empezar mi proyecto</a><span>Respuesta y propuesta lo antes posible por WhatsApp o email.</span></div>
+  </div>
+</section>
+
+<section class="band" id="incluye">
   <div class="wrap">
     <h2>Lo que recibes</h2>
     <p>Tú nos cuentas el proyecto, nosotros volamos, grabamos y te lo entregamos montado.</p>
@@ -431,13 +445,6 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 </section>
 
-<section class="band" id="proceso">
-  <div class="wrap">
-    <h2 style="margin-bottom:70px">Cómo trabajamos</h2>
-    <div class="stepsw"><svg class="fly drone-sm" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr"/></svg><div class="steps" id="steps"></div></div>
-  </div>
-</section>
-
 <section class="band price" id="precio">
   <div class="wrap">
     <div>
@@ -457,7 +464,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </section>
 
 <section class="band contact" id="contacto">
-  <svg class="cross" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr"/></svg>
+  <svg class="cross" viewBox="-75 -26 150 56" aria-hidden="true"><use href="#dr" x="-75" y="-26" width="150" height="56"/></svg>
   <div class="wrap">
     <div>
       <h2>Cuéntanos tu proyecto</h2>
@@ -524,7 +531,8 @@ const steps=[
  ["Grabamos","Una sesión de vuelo con los movimientos de cámara pensados para tu vídeo."],
  ["Recibes el vídeo","Editado y listo para publicar en 48 a 72 horas."]
 ];
-document.getElementById("steps").innerHTML=steps.map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join("");
+const sic=["M12 14h20v13H20l-6 5v-5h-2z","M12 30l20-16M22 12l10 2-2 10M12 30l4-1","M12 16h14v12H12zM26 19l6-4v14l-6-4","M22 12v14M16 20l6 6 6-6M12 32h20"];
+document.getElementById("steps").innerHTML=steps.map(([h,p],i)=>`<div class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#f27a1a" opacity=".18"/><path d="${sic[i]}" fill="none" stroke="#f27a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${h}</h3><p>${p}</p></div>`).join("");
 
 /* Plazas de la oferta: baja "quedan" cada vez que se cierre una inmobiliaria */
 const PLAZAS={total:5,quedan:3};
