@@ -108,7 +108,7 @@ nav ul a:hover{background:rgba(255,255,255,.15)}
 .ticket li{padding:9px 0 9px 30px;border-top:1px solid #e1ecf3;position:relative}
 .ticket li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--sky);border-bottom:3px solid var(--sky);transform:rotate(-45deg)}
 .spots{display:flex;gap:6px;margin:8px 0 6px}
-.spots i{flex:1;height:10px;border-radius:5px;background:var(--acc)}
+.spots i{flex:1;height:12px;border-radius:6px;background:var(--acc)}.spots i.off{background:#d4e0e8}
 .price p{color:#dcecf7}
 
 /* others */
@@ -162,7 +162,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
         <a class="btn" href="#contacto">Reservar una grabación</a>
         <a class="btn ghost" href="#portfolio">Ver vídeos</a>
       </div>
-      <div class="offer"><b>100 €</b> por vivienda · precio de lanzamiento para las 10 primeras inmobiliarias</div>
+      <div class="offer"><b>100 €</b> por vivienda · precio de lanzamiento para las 3 primeras inmobiliarias</div>
     </div>
     <div class="art">
       <svg viewBox="0 0 640 460" role="img" aria-label="Dron grabando desde el aire una casa con piscina y palmeras junto al mar">
@@ -277,15 +277,15 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
     <div>
       <h2>Precio de lanzamiento</h2>
-      <p>Estamos ampliando nuestro portfolio en Valencia capital y queremos trabajar con inmobiliarias de la zona. Por eso las 10 primeras que confíen en nosotros pagan un precio cerrado de 100 € por vivienda.</p>
+      <p>Estamos ampliando nuestro portfolio en Valencia capital y queremos trabajar con inmobiliarias de la zona. Por eso las 3 primeras que confíen en nosotros pagan un precio cerrado de 100 € por vivienda.</p>
       <p>Sin permanencia ni compromiso de volumen: pide una grabación, mira el resultado y decide.</p>
     </div>
     <div class="ticket">
       <div class="amt"><b>100 €</b><span>por vivienda, IVA no incluido</span></div>
       <ul id="pricelist"></ul>
-      <div class="spots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="note" style="color:#4a6070">Plazas disponibles para inmobiliarias: 10 de 10</p>
-      <a class="btn" href="#contacto" style="margin-top:8px">Quiero una de las 10 plazas</a>
+      <div class="spots" id="spots" aria-hidden="true"></div>
+      <p class="note" style="color:#4a6070;font-size:15px;font-weight:600" id="left">Quedan 3 de 3 plazas</p>
+      <a class="btn" href="#contacto" style="margin-top:8px">Quiero una de las plazas</a>
     </div>
   </div>
 </section>
@@ -367,6 +367,10 @@ const steps=[
 ];
 document.getElementById("steps").innerHTML=steps.map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join("");
 
+/* Plazas de la oferta: baja "quedan" cada vez que se cierre una inmobiliaria */
+const PLAZAS={total:3,quedan:3};
+document.getElementById("spots").innerHTML=Array.from({length:PLAZAS.total},(_,i)=>`<i${i<PLAZAS.quedan?"":' class="off"'}></i>`).join("");
+document.getElementById("left").textContent=PLAZAS.quedan>0?`Quedan ${PLAZAS.quedan} de ${PLAZAS.total} plazas`:"Plazas de lanzamiento agotadas";
 const pl=["Vídeo aéreo editado de 60 a 90 segundos","10 a 15 fotos aéreas","Versión horizontal y vertical","Desplazamiento incluido en Valencia capital"];
 document.getElementById("pricelist").innerHTML=pl.map(x=>`<li>${x}</li>`).join("");
 
